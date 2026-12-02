@@ -390,7 +390,8 @@ body:not(.light) .photo-card-scrim-dark {
 
 ::view-transition-old(root),
 ::view-transition-new(root) {
-  animation-duration: 0.22s;
+  animation-duration: var(--cap-dur-base);
+  animation-timing-function: var(--cap-ease);
 }
 
 @media (prefers-reduced-motion: reduce) {

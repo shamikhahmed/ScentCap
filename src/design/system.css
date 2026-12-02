@@ -795,7 +795,7 @@ select.ui-field {
   height: 100%;
   border-radius: inherit;
   background: var(--tint);
-  transition: width 600ms var(--ease);
+  transition: width var(--cap-dur-slow) var(--ease);
 }
 
 /* ---------- Bottle card ---------- */
@@ -1035,7 +1035,7 @@ select.ui-field {
 }
 
 .ui-rise {
-  animation: ui-rise 420ms var(--ease) both;
+  animation: ui-rise var(--cap-dur-page) var(--ease) both;
 }
 
 @keyframes ui-shimmer {

@@ -6,6 +6,8 @@
 
 @import "tailwindcss";
 
+@import "./cap-motion-tokens.css";
+
 @import "./design/tokens.css" layer(legacy);
 @import "./ios-tokens.css" layer(legacy);
 @import "./design/themes.css" layer(legacy);
